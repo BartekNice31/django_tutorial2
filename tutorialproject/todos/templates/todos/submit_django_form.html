@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EXAMPLE SUBMIT</title>
+</head>
+<body>
+    <h1>EXAMPLE SUBMIT</h1>
+
+    <form method="POST" action="{% url 'post_example' %}">
+        {% csrf_token %}
+        {{form.as_p}}
+        <button type="submit">SEND POST</button>
+    </form>
+</body>
+</html>

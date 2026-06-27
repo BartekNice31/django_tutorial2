@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>USER SUBMIT</title>
+</head>
+<body>
+    <h1>USER SUBMIT</h1>
+
+    <form method="POST" action="{% url 'post_user' %}">
+        {% csrf_token %}
+
+        <input type="text" name="id" placeholder="ID_USER"><br>
+        <input type="text" name="login" placeholder="LOGIN_USER"><br>
+        <input type="text" name="email" placeholder="EMAIL_USER"><br>
+
+        <button type="submit">SEND USER POST</button>
+    </form>
+</body>
+</html>
