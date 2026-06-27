@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MACHINES LIST</title>
+</head>
+<body>
+    <h1>MACHINES LIST:</h1> 
+     <ul>
+        {%for machine in machines%}
+            <li>{{machine.id}} {{machine.name}} {{machine.ip_address}}</li>
+        {%endfor%}
+     </ul>
+</body>
+</html>

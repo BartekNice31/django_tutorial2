@@ -1,0 +1,21 @@
+{% extends 'todos/base.html'%}
+{% block title %} CONTEXT DEMO {%endblock%}
+
+{%block content%}
+    <h1>DEMO VIEW</h1> 
+    <p>NAME: {{name}}</p>
+    <p>AGE: {{age}}</p>
+    <ul>
+        {% for skill in skills%}
+            <li>{{skill}}</li>
+        {%endfor%}
+    </ul>
+    {% if skills|length > 3 %}
+        <p>{{name}} has a lot of skills</p>
+    {%else%}
+        <p>{{name}} has not enough of skills</p>
+    {% endif %}
+    {% if 'DJango' in skills %}
+        <p>{{name}} knows Django</p>
+    {% endif %} 
+{%endblock%}

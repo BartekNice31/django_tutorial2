@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>List of users</title>
+</head>
+<body>
+    <h1>List of users from users project:</h1>
+    {%for user in users%}
+        <ul>
+            <li>{{user.id}}->login: {{user.login}} email: {{users.email}}</li>
+        </ul>
+    {%endfor%}
+</body>
+</html>

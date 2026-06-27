@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EXAMPLE SUBMIT</title>
+</head>
+<body>
+    <h1>EXAMPLE SUBMIT</h1>
+
+    <form method="POST" action="{% url 'post_example' %}">
+        {% csrf_token %}
+        <input type="text" name="name" placeholder="Name"></br>
+        <input type="text" name="age" placeholder="Age"></br>
+        <input type="text" name="job" placeholder="JOB"></br>
+        <button type="submit">SEND POST</button>
+    </form>
+</body>
+</html>

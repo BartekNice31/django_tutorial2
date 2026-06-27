@@ -1,0 +1,15 @@
+{% extends 'users/base.html' %}
+
+{%block title%}USERS LIST{%endblock%}
+{%block content%}
+    <ul>
+        {%for user in users%}
+            <li>{{user.id}} {{user.login}} {{user.email}}</li>
+        {%endfor%}
+    </ul>
+    <form method="POST">
+        {% csrf_token %}
+        {{form.as_p}}
+        <button type="submit">SEND FORM</button>
+    </form>
+{%endblock%}

@@ -1,0 +1,18 @@
+{% extends 'todos/base.html'%}
+
+{% block title%}
+<title>TODOS</title>
+{% endblock%}
+
+{% block content %}
+<ul>
+    {%for todo in todos%}
+        <li>{{todo.id}} {{todo.title}} - {{todo.done}} owned by {{todo.owner.name}}</li>
+    {%endfor%}
+</ul>
+<form method="POST">
+    {% csrf_token %}
+    {{form.as_p}}
+    <button type="submit">SEND FORM</button>
+</form>
+{% endblock %}

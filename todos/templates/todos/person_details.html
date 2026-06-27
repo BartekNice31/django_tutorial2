@@ -1,0 +1,14 @@
+{% extends 'todos/base.html'%}
+
+{% block title%}
+<title>{{person.name}} DETAILS</title>
+{% endblock%}
+
+{% block content %}
+<h3>YOUR TODOS</h3>
+<ul>
+    {%for todo in person.todos.all %}
+        <li>{{todo.id}} {{todo.title}} - {{todo.done}}</li>
+    {%endfor%}
+</ul> 
+{% endblock %}
